@@ -5,7 +5,7 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#FAF9F7"
+    android:background="@color/screen_bg"
     android:orientation="vertical"
     android:padding="16dp"
     tools:context=".MainActivity">
@@ -13,21 +13,24 @@
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:orientation="vertical">
+        android:orientation="vertical"
+        android:padding="16dp">
 
         <TextView
-            android:layout_width="80dp"
+            android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_gravity="center"
             android:layout_marginBottom="12dp"
-            android:text="Character Profile"
-            android:textColor="#1A1A1A"
+            android:text="@string/title"
+            android:textColor="@color/text_dark"
             android:textSize="20sp"
             android:textStyle="bold" />
 
         <ScrollView
             android:layout_width="match_parent"
-            android:layout_height="wrap_content">
+            android:layout_weight="1"
+            android:layout_height="0dp">
+
 
             <LinearLayout
                 android:layout_width="match_parent"
@@ -47,32 +50,34 @@
                         android:orientation="horizontal"
                         android:padding="12dp">
                         <ImageView
-                            android:layout_width="140dp"
-                            android:layout_height="50dp"
-                            android:scaleType="fitXY"
+                            android:id="@+id/iv_avatar"
+                            android:layout_width="80dp"
+                            android:layout_height="80dp"
+                            android:scaleType="centerCrop"
                             android:src="@mipmap/ic_launcher" />
                         <LinearLayout
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_marginStart="12dp"
-                            android:layout_weight="1">
+                            android:layout_weight="1"
+                            android:orientation="vertical">
                             <TextView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
-                                android:text="Kairo Shin"
+                                android:text="@string/hero_name"
                                 android:textColor="#1A1A1A"
                                 android:textSize="20sp"
                                 android:textStyle="bold" />
                             <TextView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
-                                android:text="Class: Wind Warrior"
-                                android:textColor="#666666"
+                                android:text="@string/hero_class"
+                                android:textColor="@color/text_grey"
                                 android:textSize="14sp" />
                             <TextView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
-                                android:text="Level: 42"
+                                android:text="@string/hero_level"
                                 android:textColor="#7A3219"
                                 android:textSize="14sp" />
                         </LinearLayout>
@@ -84,8 +89,7 @@
                     android:layout_height="wrap_content"
                     android:layout_marginTop="8dp"
                     android:layout_marginBottom="8dp"
-                    android:gravity="end"
-                    android:text="Equipment"
+                    android:text="@string/equipment"
                     android:textColor="#1A1A1A"
                     android:textSize="16sp"
                     android:textStyle="bold" />
@@ -98,7 +102,8 @@
                     <LinearLayout
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:orientation="vertical">
+                        android:orientation="vertical"
+                        android:padding="12dp">
                         <LinearLayout
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
@@ -112,7 +117,7 @@
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
                                 android:layout_marginStart="10dp"
-                                android:text="Storm Sword (Atk +25)"
+                                android:text="@string/sword"
                                 android:textColor="#1A1A1A"
                                 android:textSize="15sp" />
                         </LinearLayout>
@@ -129,7 +134,7 @@
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
                                 android:layout_marginStart="10dp"
-                                android:text="Wind Cloak (Def +15)"
+                                android:text="@string/cloak"
                                 android:textColor="#1A1A1A"
                                 android:textSize="15sp" />
                         </LinearLayout>
@@ -137,7 +142,7 @@
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:gravity="center_vertical"
-                            android:orientation="vertical">
+                            android:orientation="horizontal">
                             <ImageView
                                 android:layout_width="20dp"
                                 android:layout_height="20dp"
@@ -146,13 +151,13 @@
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
                                 android:layout_marginStart="10dp"
-                                android:text="Gale Boots (Spd +20)"
+                                android:text="@string/boots"
                                 android:textColor="#1A1A1A"
                                 android:textSize="15sp" />
                         </LinearLayout>
                         <LinearLayout
                             android:layout_width="match_parent"
-                            android:layout_height="0dp"
+                            android:layout_height="wrap_content"
                             android:gravity="center_vertical"
                             android:orientation="horizontal">
                             <ImageView
@@ -163,8 +168,8 @@
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
                                 android:layout_marginStart="10dp"
-                                android:text="Zephyr Ring (Crit +10%)"
-                                android:textColor="#1A1A1A"
+                                android:text="@string/ring"
+                                android:textColor="@color/text_dark"
                                 android:textSize="15sp" />
                         </LinearLayout>
                     </LinearLayout>
@@ -173,8 +178,8 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Character Biography"
-                    android:textColor="#1A1A1A"
+                    android:text="@string/bio_title"
+                    android:textColor="@color/text_dark"
                     android:textSize="16sp"
                     android:textStyle="bold" />
                 <TextView
@@ -183,15 +188,15 @@
                     android:layout_marginTop="4dp"
                     android:layout_marginBottom="14dp"
                     android:text="A young wanderer from the windy plains who trains in gale magic. Fast, agile, and always looking for adventure."
-                    android:textColor="#4A4A4A"
+                    android:textColor="@color/text_bio"
                     android:textSize="14sp" />
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginBottom="8dp"
-                    android:text="Special Skills"
-                    android:textColor="#1A1A1A"
+                    android:text="@string/skills"
+                    android:textColor="@color/text_dark"
                     android:textSize="16sp"
                     android:textStyle="bold" />
 
@@ -207,33 +212,34 @@
                         android:orientation="horizontal"
                         android:padding="10dp">
                         <ImageView
-                            android:layout_width="84dp"
-                            android:layout_height="84dp"
+                            android:layout_width="32dp"
+                            android:layout_height="32dp"
                             android:src="@android:drawable/ic_menu_compass" />
                         <LinearLayout
-                            android:layout_width="match_parent"
+                            android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_marginStart="10dp"
-                            android:orientation="vertical">
+                            android:orientation="vertical"
+                            android:layout_weight="1">
                             <TextView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
-                                android:text="Gale Slash"
-                                android:textColor="#1A1A1A"
+                                android:text="@string/slash"
+                                android:textColor="@color/text_dark"
                                 android:textSize="15sp" />
                             <TextView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
-                                android:text="Deals 120 wind damage"
-                                android:textColor="#666666"
+                                android:text="@string/slash_desc"
+                                android:textColor="@color/text_grey"
                                 android:textSize="13sp" />
                         </LinearLayout>
-                        <Button
+                        <Button android:id="@+id/btn_level_up_1"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:backgroundTint="#7A3219"
-                            android:text="+ Level Up"
-                            android:textColor="#FFFFFF"
+                            android:backgroundTint="@color/accent"
+                            android:text="@string/level_up"
+                            android:textColor="@color/button_text"
                             android:textSize="12sp" />
                     </LinearLayout>
                 </androidx.cardview.widget.CardView>
@@ -250,34 +256,34 @@
                         android:orientation="horizontal"
                         android:padding="10dp">
                         <ImageView
-                            android:layout_width="10dp"
-                            android:layout_height="10dp"
+                            android:layout_width="32dp"
+                            android:layout_height="32dp"
                             android:src="@android:drawable/ic_menu_manage" />
                         <LinearLayout
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_marginStart="10dp"
                             android:layout_weight="1"
-                            android:orientation="horizontal">
+                            android:orientation="vertical">
                             <TextView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
-                                android:text="Wind Shield"
-                                android:textColor="#1A1A1A"
+                                android:text="@string/shield"
+                                android:textColor="@color/text_dark"
                                 android:textSize="15sp" />
                             <TextView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
-                                android:text="Blocks 80 damage"
-                                android:textColor="#666666"
+                                android:text="@string/shield_desc"
+                                android:textColor="@color/text_grey"
                                 android:textSize="13sp" />
                         </LinearLayout>
-                        <Button
-                            android:layout_width="55dp"
-                            android:layout_height="80dp"
-                            android:backgroundTint="#7A3219"
-                            android:text="+ Level Up"
-                            android:textColor="#FFFFFF"
+                        <Button android:id="@+id/btn_level_up_2"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:backgroundTint="@color/accent"
+                            android:text="@string/level_up"
+                            android:textColor="@color/button_text"
                             android:textSize="12sp" />
                     </LinearLayout>
                 </androidx.cardview.widget.CardView>
@@ -306,22 +312,22 @@
                             <TextView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
-                                android:text="Cyclone Dash"
-                                android:textColor="#1A1A1A"
+                                android:text="@string/dash"
+                                android:textColor="@color/text_dark"
                                 android:textSize="15sp" />
                             <TextView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
                                 android:text="Speed +50% for 5s"
-                                android:textColor="#666666"
+                                android:textColor="@color/text_grey"
                                 android:textSize="13sp" />
                         </LinearLayout>
-                        <Button
+                        <Button android:id="@+id/btn_level_up_3"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:backgroundTint="#7A3219"
-                            android:text="+ Level Up"
-                            android:textColor="#FFFFFF"
+                            android:backgroundTint="@color/accent"
+                            android:text="@string/level_up"
+                            android:textColor="@color/button_text"
                             android:textSize="12sp" />
                     </LinearLayout>
                 </androidx.cardview.widget.CardView>
@@ -334,7 +340,9 @@
                     <LinearLayout
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:orientation="horizontal">
+                        android:orientation="horizontal"
+                        android:layout_gravity="center_vertical"
+                        android:padding="10dp">
                         <ImageView
                             android:layout_width="32dp"
                             android:layout_height="32dp"
@@ -343,26 +351,27 @@
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
-                            android:orientation="vertical">
+                            android:orientation="vertical"
+                            android:layout_marginStart="10dp">
                             <TextView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
-                                android:text="Tempest Leap"
-                                android:textColor="#1A1A1A"
+                                android:text="@string/leap"
+                                android:textColor="@color/text_dark"
                                 android:textSize="15sp" />
                             <TextView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
-                                android:text="Leaps over obstacles"
-                                android:textColor="#666666"
+                                android:text="@string/leap_desc"
+                                android:textColor="@color/text_grey"
                                 android:textSize="13sp" />
                         </LinearLayout>
-                        <Button
+                        <Button android:id="@+id/btn_level_up_4"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:backgroundTint="#7A3219"
-                            android:text="+ Level Up"
-                            android:textColor="#7A3219"
+                            android:backgroundTint="@color/accent"
+                            android:text="@string/level_up"
+                            android:textColor="@color/button_text"
                             android:textSize="12sp" />
                     </LinearLayout>
                 </androidx.cardview.widget.CardView>
@@ -375,20 +384,22 @@
             android:layout_marginTop="12dp"
             android:orientation="horizontal">
             <Button
+                android:id="@+id/btn_favorite"
                 android:layout_width="0dp"
-                android:layout_height="80dp"
+                android:layout_height="56dp"
                 android:layout_marginEnd="8dp"
                 android:layout_weight="1"
-                android:backgroundTint="#7A3219"
+                android:backgroundTint="@color/accent"
                 android:text="Favorite"
-                android:textColor="#FFFFFF" />
+                android:textColor="@color/button_text" />
             <Button
-                android:layout_width="70dp"
-                android:layout_height="32dp"
-                android:backgroundTint="#7A3219"
-                android:text="Share"
-                android:textColor="#FFFFFF"
-                android:textSize="9sp" />
+                android:id="@+id/btn_string"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                android:layout_weight="1"
+                android:backgroundTint="@color/accent"
+                android:text="@string/share"
+                android:textColor="@color/button_text"/>
         </LinearLayout>
     </LinearLayout>
 </LinearLayout>
