@@ -1,3 +1,26 @@
 <resources>
     <string name="app_name">AppUIAssignment1</string>
+    <string name="title">Character Profile</string>
+    <string name="hero_name">Kairo Shin</string>
+    <string name="hero_class">Class: Wind Warrior</string>
+    <string name="hero_level">Level: 42</string>
+    <string name="equipment">Equipment</string>
+    <string name="sword">Storm Sword (Atk +25)</string>
+    <string name="cloak">Wind Cloak (Def +15)</string>
+    <string name="boots">Gale Boots (Spd +20)</string>
+    <string name="ring" formatted="false">Zephyr Ring (Crit +10%)</string>
+    <string name="bio_title">Character Biography</string>
+    <string name="bio">A young wanderer from the windy plains who trains in gale magic. Fast, agile, and always looking for adventure.</string>
+    <string name="skills">Special Skills</string>
+    <string name="slash">Gale Slash</string>
+    <string name="slash_desc">Deals 120 wind damage</string>
+    <string name="shield">Wind Shield</string>
+    <string name="shield_desc">Blocks 80 damage</string>
+    <string name="dash">Cyclone Dash</string>
+    <string name="dash_desc" formatted="false">Speed +50% for 5s</string>
+    <string name="leap">Tempest Leap</string>
+    <string name="leap_desc">Leaps over obstacles</string>
+    <string name="level_up">+ Level Up</string>
+    <string name="favorite">Favorite</string>
+    <string name="share">Share</string>
 </resources>
