@@ -5,19 +5,13 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:orientation="horizontal"
-    android:background="#FFF9F5">
-
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="hello"
-        android:textColor="@color/black"/>
+    android:orientation="vertical"
+    android:background="#FFF7F0">
 
     <ScrollView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:fillViewport="false"
+        android:fillViewport="true"
         android:scrollbars="vertical"
         android:paddingTop="80dp">
 
@@ -25,19 +19,25 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="vertical"
-            android:padding="8dp">
+            android:padding="16dp">
 
             <LinearLayout
-                android:layout_width="match_parent"
+                android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:orientation="vertical"
-                android:layout_gravity="center_horizontal"
-                android:padding="8dp">
+                android:padding="16dp">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Your Bookshelf"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="#DA2C43"
+                    />
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_gravity="end"
                     android:text="Welcome Back!"
                     android:textSize="24sp"
                     android:textStyle="bold" />
@@ -46,16 +46,14 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="Discover your next favourite book"
-                    android:gravity="end"
-                    android:textSize="14sp"
-                    android:textColor="#777777"/>
+                    android:textSize="16sp"
+                    />
             </LinearLayout>
 
             <androidx.cardview.widget.CardView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginHorizontal="4dp"
-                android:layout_marginTop="30dp"
+                android:layout_marginTop="8dp"
                 app:cardCornerRadius="12dp"
                 app:cardElevation="4dp"
                 app:cardBackgroundColor="#FFFFFF">
@@ -63,22 +61,25 @@
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:orientation="vertical"
-                    android:gravity="center_vertical">
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:padding="5dp">
 
-                    <ImageView
-                        android:layout_width="12dp"
-                        android:layout_height="12dp"
-                        android:layout_margin="8dp"
-                        android:contentDescription="Search icon"/>
+                <ImageView
+                    android:layout_width="18dp"
+                    android:layout_height="19dp"
+                    android:layout_margin="8dp"
+                    android:contentDescription="Search icon"
+                    android:src="@drawable/search_icon" />
 
-                    <EditText
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:hint="Search books..."
-                        android:singleLine="false"
-                        android:textSize="14sp"
-                        android:background="@android:color/transparent"/>
+                <EditText
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@android:color/transparent"
+                    android:gravity="center_vertical"
+                    android:hint="Search Title, Author and Books"
+                    android:singleLine="false"
+                    android:textSize="14sp" />
                 </LinearLayout>
 
             </androidx.cardview.widget.CardView>
@@ -86,33 +87,42 @@
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="100dp"
+                android:layout_marginTop="24dp"
                 android:layout_marginBottom="12dp"
                 android:text="Explore Genres"
                 android:textSize="20sp"
                 android:textStyle="bold"
-                android:textColor="#DDDDDD"/>
+                />
 
             <HorizontalScrollView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:scrollbars="vertical"
-                android:fillViewport="true">
+                android:scrollbars="horizontal"
+                android:fillViewport="false">
 
                 <LinearLayout
                     android:id="@+id/genreContainer"
-                    android:layout_width="match_parent"
+                    android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:orientation="vertical"
+                    android:orientation="horizontal"
                     android:padding="4dp">
-
                     <Button
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_margin="6dp"
+                        android:padding="10dp"
+                        android:text="Horror"
+                        android:textColor="#FFFFFF"
+                        android:background="#F6453A"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="6dp"
+                        android:padding="10dp"
                         android:text="Action"
                         android:textColor="#FFFFFF"
-                        android:background="#F26B3A"/>
+                        android:background="#F6453A"/>
 
 
                     <TextView
@@ -122,26 +132,43 @@
                         android:padding="10dp"
                         android:text="Fantasy"
                         android:textColor="#FFFFFF"
-                        android:background="#F26B3A"/>
+                        android:background="#F6453A"/>
 
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_margin="6dp"
-                        android:layout_gravity="end"
                         android:padding="10dp"
                         android:text="Mystery"
                         android:textColor="#FFFFFF"
-                        android:background="#F26B3A"/>
+                        android:background="#F6453A"/>
+
+                    <Button
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="6dp"
+                        android:padding="10dp"
+                        android:text="Romance"
+                        android:textColor="#FFFFFF"
+                        android:background="#F6453A"/>
 
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_margin="6dp"
-                        android:padding="1dp"
-                        android:text="Romance"
+                        android:padding="10dp"
+                        android:text="Drama"
                         android:textColor="#FFFFFF"
-                        android:background="#F26B3A"/>
+                        android:background="#F6453A"/>
+                    <Button
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="6dp"
+                        android:padding="10dp"
+                        android:text="Classic"
+                        android:textColor="#FFFFFF"
+                        android:background="#F6453A"/>
+
 
                 </LinearLayout>
             </HorizontalScrollView>
@@ -150,14 +177,16 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="24dp"
+                android:layout_marginBottom="8dp"
                 android:text="Popular Books"
                 android:textSize="20sp"
+                android:textStyle="bold"
                 android:textColor="#2B2421"/>
 
             <HorizontalScrollView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:scrollbars="vertical">
+                android:scrollbars="horizontal">
 
                 <LinearLayout
                     android:layout_width="wrap_content"
@@ -165,25 +194,28 @@
                     android:orientation="horizontal">
 
                     <ImageView
-                        android:layout_width="250dp"
-                        android:layout_height="300dp"
+                        android:layout_width="120dp"
+                    android:layout_height="180dp"
+                    android:layout_margin="8dp"
+                    android:src="@drawable/book7"
+                    android:scaleType="centerCrop"
+                    android:contentDescription="Book cover"/>
+
+                    <ImageView
+                        android:layout_width="120dp"
+                        android:layout_height="180dp"
                         android:layout_margin="8dp"
-                        android:src="@drawable/book1"
-                        android:scaleType="fitXY" />
+                        android:src="@drawable/book6"
+                        android:scaleType="centerCrop"
+                        android:contentDescription="Book cover" />
 
                     <ImageView
                         android:layout_width="120dp"
                         android:layout_height="180dp"
                         android:layout_margin="8dp"
                         android:src="@drawable/book2"
-                        android:scaleType="centerCrop" />
-
-                    <ImageView
-                        android:layout_width="120dp"
-                        android:layout_height="180dp"
-                        android:layout_margin="8dp"
-                        android:src="@drawable/book3"
-                        android:scaleType="centerCrop" />
+                        android:scaleType="centerCrop"
+                        android:contentDescription="Book cover" />
 
                 </LinearLayout>
             </HorizontalScrollView>
@@ -200,7 +232,8 @@
 
             <HorizontalScrollView
                 android:layout_width="match_parent"
-                android:layout_height="wrap_content">
+                android:layout_height="wrap_content"
+                android:scrollbars="horizontal">
 
                 <LinearLayout
                     android:layout_width="wrap_content"
@@ -220,14 +253,18 @@
                         android:layout_height="180dp"
                         android:layout_margin="8dp"
                         android:src="@drawable/book5"
-                        android:scaleType="centerCrop" />
+                        android:scaleType="centerCrop"
+                        android:contentDescription="Book cover"/>
 
                     <ImageView
                         android:layout_width="120dp"
                         android:layout_height="180dp"
                         android:layout_margin="8dp"
-                        android:src="@drawable/book6"
-                        android:scaleType="centerCrop" />
+                        android:src="@drawable/book8"
+                        android:scaleType="centerCrop"
+                        android:contentDescription="Book cover"/>
+
+
 
                 </LinearLayout>
             </HorizontalScrollView>
@@ -245,7 +282,7 @@
             <HorizontalScrollView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:scrollbars="vertical">
+                android:scrollbars="horizontal">
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -253,28 +290,28 @@
                     android:orientation="horizontal">
 
                     <ImageView
-                        android:layout_width="0dp"
+                        android:layout_width="120dp"
                         android:layout_height="200dp"
                         android:layout_weight="1"
                         android:layout_margin="8dp"
-                        android:src="@drawable/book7"
+                        android:src="@drawable/book6"
                         android:scaleType="centerCrop"/>
 
                     <ImageView
-                        android:layout_width="0dp"
-                        android:layout_height="200dp"
-                        android:layout_weight="1"
-                        android:layout_margin="8dp"
-                        android:src="@drawable/book8"
-                        android:scaleType="centerCrop"/>
-
-                    <ImageView
-                        android:layout_width="0dp"
+                        android:layout_width="120dp"
                         android:layout_height="200dp"
                         android:layout_weight="1"
                         android:layout_margin="8dp"
                         android:src="@drawable/book9"
                         android:scaleType="centerCrop"/>
+                    <ImageView
+                        android:layout_width="120dp"
+                        android:layout_height="200dp"
+                        android:layout_margin="8dp"
+                        android:layout_weight="1"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/book1"
+                        android:contentDescription="Book cover"/>
 
                 </LinearLayout>
             </HorizontalScrollView>
