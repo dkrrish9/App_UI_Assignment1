@@ -5,7 +5,7 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#FAF9F7"
+    android:background="#dc9750"
     android:orientation="vertical"
     android:padding="16dp"
     tools:context=".MainActivity">
@@ -16,13 +16,13 @@
         android:orientation="vertical">
 
         <TextView
-            android:layout_width="80dp"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_gravity="center"
             android:layout_marginBottom="12dp"
+            android:gravity="center_horizontal"
             android:text="Character Profile"
-            android:textColor="#1A1A1A"
-            android:textSize="20sp"
+            android:textColor="#1e2640"
+            android:textSize="30sp"
             android:textStyle="bold" />
 
         <ScrollView
@@ -40,39 +40,39 @@
                     android:layout_height="wrap_content"
                     android:layout_marginBottom="12dp"
                     app:cardCornerRadius="12dp">
+
                     <LinearLayout
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
                         android:gravity="center_vertical"
                         android:orientation="horizontal"
                         android:padding="12dp">
+
                         <ImageView
-                            android:layout_width="140dp"
-                            android:layout_height="50dp"
-                            android:scaleType="fitXY"
-                            android:src="@mipmap/ic_launcher" />
+                            android:layout_width="160dp"
+                            android:layout_height="140dp"
+                            app:srcCompat="@drawable/sanji2" />
+
                         <LinearLayout
-                            android:layout_width="0dp"
-                            android:layout_height="wrap_content"
+                            android:layout_width="513dp"
+                            android:layout_height="match_parent"
                             android:layout_marginStart="12dp"
-                            android:layout_weight="1">
+                            android:layout_weight="1"
+                            android:orientation="vertical"
+                            android:padding="5dp">
+
                             <TextView
-                                android:layout_width="wrap_content"
+                                android:layout_width="323dp"
                                 android:layout_height="wrap_content"
-                                android:text="Kairo Shin"
-                                android:textColor="#1A1A1A"
+                                android:text="𝐕𝐢𝐧𝐬𝐦𝐨𝐤𝐞 𝐒𝐚𝐧𝐣𝐢"
+                                android:textColor="#1e2640"
                                 android:textSize="20sp"
                                 android:textStyle="bold" />
+
                             <TextView
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:text="Class: Wind Warrior"
-                                android:textColor="#666666"
-                                android:textSize="14sp" />
-                            <TextView
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:text="Level: 42"
+                                android:layout_width="match_parent"
+                                android:layout_height="41dp"
+                                android:text="BOUNTY-1,032,000,000 Berries"
                                 android:textColor="#7A3219"
                                 android:textSize="14sp" />
                         </LinearLayout>
@@ -84,9 +84,9 @@
                     android:layout_height="wrap_content"
                     android:layout_marginTop="8dp"
                     android:layout_marginBottom="8dp"
-                    android:gravity="end"
-                    android:text="Equipment"
-                    android:textColor="#1A1A1A"
+                    android:gravity="center_horizontal"
+                    android:text="Attacks"
+                    android:textColor="#1e2640"
                     android:textSize="16sp"
                     android:textStyle="bold" />
 
@@ -95,70 +95,74 @@
                     android:layout_height="wrap_content"
                     android:layout_marginBottom="8dp"
                     app:cardCornerRadius="10dp">
+
                     <LinearLayout
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
                         android:orientation="vertical">
+
                         <LinearLayout
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:gravity="center_vertical"
                             android:orientation="horizontal">
-                            <ImageView
-                                android:layout_width="20dp"
-                                android:layout_height="20dp"
-                                android:src="@android:drawable/ic_menu_gallery" />
+
                             <TextView
-                                android:layout_width="wrap_content"
+                                android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
+                                android:layout_margin="10dp"
                                 android:layout_marginStart="10dp"
-                                android:text="Storm Sword (Atk +25)"
+                                android:gravity="center_horizontal"
+                                android:text="Hell Memories :: Attack-100"
                                 android:textColor="#1A1A1A"
                                 android:textSize="15sp" />
                         </LinearLayout>
+
                         <LinearLayout
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:gravity="center_vertical"
                             android:orientation="horizontal">
-                            <ImageView
-                                android:layout_width="20dp"
-                                android:layout_height="20dp"
-                                android:src="@android:drawable/ic_menu_edit" />
+
                             <TextView
-                                android:layout_width="wrap_content"
+                                android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
+                                android:layout_margin="10dp"
                                 android:layout_marginStart="10dp"
-                                android:text="Wind Cloak (Def +15)"
+                                android:gravity="center_horizontal"
+                                android:text="Collier Strike :: Attack-80"
                                 android:textColor="#1A1A1A"
                                 android:textSize="15sp" />
                         </LinearLayout>
+
                         <LinearLayout
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:gravity="center_vertical"
-                            android:orientation="vertical">
-                            <ImageView
-                                android:layout_width="20dp"
-                                android:layout_height="20dp"
-                                android:src="@android:drawable/ic_menu_mylocation" />
+                            android:orientation="horizontal">
+
                             <TextView
-                                android:layout_width="wrap_content"
+                                android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
+                                android:layout_margin="10dp"
                                 android:layout_marginStart="10dp"
-                                android:text="Gale Boots (Spd +20)"
+                                android:gravity="center_horizontal"
+                                android:text=" Concasse :: Attack-85"
                                 android:textColor="#1A1A1A"
                                 android:textSize="15sp" />
                         </LinearLayout>
+
                         <LinearLayout
                             android:layout_width="match_parent"
                             android:layout_height="0dp"
                             android:gravity="center_vertical"
                             android:orientation="horizontal">
+
                             <ImageView
                                 android:layout_width="20dp"
                                 android:layout_height="20dp"
                                 android:src="@android:drawable/ic_menu_add" />
+
                             <TextView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
@@ -171,25 +175,28 @@
                 </androidx.cardview.widget.CardView>
 
                 <TextView
-                    android:layout_width="wrap_content"
+                    android:layout_width="match_parent"
                     android:layout_height="wrap_content"
+                    android:gravity="center_horizontal"
                     android:text="Character Biography"
                     android:textColor="#1A1A1A"
                     android:textSize="16sp"
                     android:textStyle="bold" />
+
                 <TextView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="4dp"
                     android:layout_marginBottom="14dp"
-                    android:text="A young wanderer from the windy plains who trains in gale magic. Fast, agile, and always looking for adventure."
+                    android:text="Born into the North Blue's Germa 66 royal family, Vinsmoke Sanji is the chivalrous chef and powerful martial artist serving under Monkey D. Luffy as a senior officer of the Straw Hat Pirates, seeking the legendary All Blue."
                     android:textColor="#4A4A4A"
                     android:textSize="14sp" />
 
                 <TextView
-                    android:layout_width="wrap_content"
+                    android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginBottom="8dp"
+                    android:gravity="center_horizontal"
                     android:text="Special Skills"
                     android:textColor="#1A1A1A"
                     android:textSize="16sp"
@@ -200,34 +207,42 @@
                     android:layout_height="wrap_content"
                     android:layout_marginBottom="8dp"
                     app:cardCornerRadius="10dp">
+
                     <LinearLayout
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
                         android:gravity="center_vertical"
                         android:orientation="horizontal"
                         android:padding="10dp">
+
                         <ImageView
-                            android:layout_width="84dp"
-                            android:layout_height="84dp"
-                            android:src="@android:drawable/ic_menu_compass" />
+                            android:layout_width="132dp"
+                            android:layout_height="120dp"
+                            android:layout_marginRight="20dp"
+                            android:src="@mipmap/skywalk" />
+
                         <LinearLayout
-                            android:layout_width="match_parent"
+                            android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_marginStart="10dp"
+                            android:layout_weight="1"
                             android:orientation="vertical">
+
                             <TextView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
-                                android:text="Gale Slash"
+                                android:text="Sky Walk"
                                 android:textColor="#1A1A1A"
-                                android:textSize="15sp" />
+                                android:textSize="20sp" />
+
                             <TextView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
-                                android:text="Deals 120 wind damage"
+                                android:text="Speed Boost - 150"
                                 android:textColor="#666666"
                                 android:textSize="13sp" />
                         </LinearLayout>
+
                         <Button
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
@@ -243,79 +258,42 @@
                     android:layout_height="wrap_content"
                     android:layout_marginBottom="8dp"
                     app:cardCornerRadius="10dp">
-                    <LinearLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:gravity="center_vertical"
-                        android:orientation="horizontal"
-                        android:padding="10dp">
-                        <ImageView
-                            android:layout_width="10dp"
-                            android:layout_height="10dp"
-                            android:src="@android:drawable/ic_menu_manage" />
-                        <LinearLayout
-                            android:layout_width="0dp"
-                            android:layout_height="wrap_content"
-                            android:layout_marginStart="10dp"
-                            android:layout_weight="1"
-                            android:orientation="horizontal">
-                            <TextView
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:text="Wind Shield"
-                                android:textColor="#1A1A1A"
-                                android:textSize="15sp" />
-                            <TextView
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:text="Blocks 80 damage"
-                                android:textColor="#666666"
-                                android:textSize="13sp" />
-                        </LinearLayout>
-                        <Button
-                            android:layout_width="55dp"
-                            android:layout_height="80dp"
-                            android:backgroundTint="#7A3219"
-                            android:text="+ Level Up"
-                            android:textColor="#FFFFFF"
-                            android:textSize="12sp" />
-                    </LinearLayout>
-                </androidx.cardview.widget.CardView>
 
-                <androidx.cardview.widget.CardView
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginBottom="8dp"
-                    app:cardCornerRadius="10dp">
                     <LinearLayout
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
                         android:gravity="center_vertical"
                         android:orientation="horizontal"
                         android:padding="10dp">
+
                         <ImageView
-                            android:layout_width="32dp"
-                            android:layout_height="32dp"
-                            android:src="@android:drawable/ic_menu_directions" />
+                            android:layout_width="120dp"
+                            android:layout_height="170dp"
+                            android:layout_margin="20dp"
+                            android:src="@mipmap/ifritjambe" />
+
                         <LinearLayout
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_marginStart="10dp"
                             android:layout_weight="1"
                             android:orientation="vertical">
+
                             <TextView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
-                                android:text="Cyclone Dash"
+                                android:text="Ifrit Jambe"
                                 android:textColor="#1A1A1A"
-                                android:textSize="15sp" />
+                                android:textSize="20sp" />
+
                             <TextView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
-                                android:text="Speed +50% for 5s"
+                                android:text="Attack Power - 200"
                                 android:textColor="#666666"
                                 android:textSize="13sp" />
                         </LinearLayout>
+
                         <Button
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
@@ -331,41 +309,121 @@
                     android:layout_height="wrap_content"
                     android:layout_marginBottom="8dp"
                     app:cardCornerRadius="10dp">
+
                     <LinearLayout
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:orientation="horizontal">
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:padding="10dp">
+
                         <ImageView
-                            android:layout_width="32dp"
-                            android:layout_height="32dp"
-                            android:src="@android:drawable/ic_menu_send" />
+                            android:layout_width="120dp"
+                            android:layout_height="200dp"
+                            android:layout_margin="20dp"
+                            android:src="@mipmap/diablejambe" />
+
                         <LinearLayout
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
+                            android:layout_marginStart="10dp"
                             android:layout_weight="1"
                             android:orientation="vertical">
+
                             <TextView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
-                                android:text="Tempest Leap"
+                                android:text="Diable Jambe"
                                 android:textColor="#1A1A1A"
-                                android:textSize="15sp" />
+                                android:textSize="20sp" />
+
                             <TextView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
-                                android:text="Leaps over obstacles"
+                                android:text="Attack Power - 120"
                                 android:textColor="#666666"
                                 android:textSize="13sp" />
                         </LinearLayout>
+
                         <Button
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:backgroundTint="#7A3219"
                             android:text="+ Level Up"
-                            android:textColor="#7A3219"
+                            android:textColor="#FFFFFF"
                             android:textSize="12sp" />
                     </LinearLayout>
                 </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="8dp"
+                    app:cardCornerRadius="10dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:padding="10dp">
+
+                        <ImageView
+                            android:layout_width="150dp"
+                            android:layout_height="130dp"
+                            android:layout_margin="20dp"
+                            android:src="@mipmap/sobamask" />
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:gravity="center_vertical"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Germa Awakening"
+                                android:textColor="#1A1A1A"
+                                android:textSize="20sp" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Defense - 150"
+                                android:textColor="#666666"
+                                android:textSize="13sp" />
+                        </LinearLayout>
+
+                        <Button
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:backgroundTint="#7A3219"
+                            android:text="+ Level Up"
+                            android:textColor="#ffffff"
+                            android:textSize="12sp" />
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <Button
+                    android:layout_width="wrap_content"
+                    android:layout_height="96dp"
+                    android:layout_weight="1"
+                    android:backgroundTint="#7A3219"
+                    android:text="<--Back"
+                    android:textColor="#FFFFFF"
+                    android:textSize="15dp" />
+
+                <Button
+                    android:layout_width="wrap_content"
+                    android:layout_height="105dp"
+                    android:layout_gravity="end"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:backgroundTint="#7A3219"
+                    android:text=" Next-->"
+                    android:textColor="#FFFFFF" />
             </LinearLayout>
         </ScrollView>
 
@@ -374,21 +432,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="12dp"
             android:orientation="horizontal">
-            <Button
-                android:layout_width="0dp"
-                android:layout_height="80dp"
-                android:layout_marginEnd="8dp"
-                android:layout_weight="1"
-                android:backgroundTint="#7A3219"
-                android:text="Favorite"
-                android:textColor="#FFFFFF" />
-            <Button
-                android:layout_width="70dp"
-                android:layout_height="32dp"
-                android:backgroundTint="#7A3219"
-                android:text="Share"
-                android:textColor="#FFFFFF"
-                android:textSize="9sp" />
+
         </LinearLayout>
     </LinearLayout>
 </LinearLayout>
