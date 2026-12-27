@@ -2,7 +2,7 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
-    <color name="cream">#FFF9F5</color>
+    <color name="cream">#F0DDCE</color>
     <color name="dark_brown">#2B2421</color>
     <color name="terracotta">#D97757</color>
     <color name="light_terracotta">#FCE8DF</color>
