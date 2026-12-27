@@ -1,3 +1,16 @@
 <resources>
-    <string name="app_name">My App</string>
+    <string name="app_name">Books Homepage</string>
+    <string name="welcome_title">Welcome Back!</string>
+    <string name="welcome_subtitle">Discover your next favourite book</string>
+    <string name="search_hint">Search books.....</string>
+    <string name="explore_genres">Explore Genres</string>
+    <string name="genre_action">Action</string>
+    <string name="genre_fantasy">Fantasy</string>
+    <string name="genre_mystery">Mystery</string>
+    <string name="genre_adventure">Adventure</string>
+    <string name="popular_books">Popular Books</string>
+    <string name="you_may_like">You May Like</string>
+    <string name="recently_added">Recently Added</string>
+    <string name="search_icon_description">Search</string>
+    <string name="book_cover_description">Book cover</string>
 </resources>
