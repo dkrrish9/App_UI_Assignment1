@@ -1,5 +1,24 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <!-- FOLIO Theme -->
+    <color name="folio_background">#F7F6F1</color>
+    <color name="folio_surface">#FFFFFF</color>
+
+    <!-- Typography -->
+    <color name="folio_text">#20352B</color>
+    <color name="folio_muted">#58665C</color>
+
+    <!-- Brand -->
+    <color name="folio_green">#315C46</color>
+    <color name="folio_green_dark">#234432</color>
+    <color name="folio_mint">#DDE9DF</color>
+
+    <!-- Components -->
+    <color name="folio_border">#E3E8E2</color>
+    <color name="folio_chip">#EFF3EE</color>
+
 </resources>

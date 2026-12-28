@@ -1,285 +1,544 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout
+
+<ScrollView
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:orientation="horizontal"
-    android:background="#FFF9F5">
+    android:background="@color/folio_background"
+    android:fillViewport="true"
+    android:scrollbars="none">
 
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="hello"
-        android:textColor="@color/black"/>
-
-    <ScrollView
+    <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:fillViewport="false"
-        android:scrollbars="vertical"
-        android:paddingTop="80dp">
+        android:orientation="vertical"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:paddingTop="26dp"
+        android:paddingBottom="30dp">
+
+        <!-- BRAND -->
+
+        <TextView
+            android:id="@+id/brandName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/brand_name"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.16"
+            android:textColor="@color/folio_green"/>
+
+        <TextView
+            android:id="@+id/brandTagline"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/brand_tagline"
+            android:textSize="11sp"
+            android:letterSpacing="0.20"
+            android:textColor="@color/folio_muted"
+            android:layout_marginTop="2dp"/>
+
+
+        <!-- WELCOME -->
+
+        <TextView
+            android:id="@+id/welcomeTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:text="@string/welcome_title"
+            android:textSize="27sp"
+            android:textStyle="bold"
+            android:textColor="@color/folio_text"/>
+
+        <TextView
+            android:id="@+id/welcomeSubtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="@string/welcome_subtitle"
+            android:textSize="14sp"
+            android:textColor="@color/folio_muted"/>
+
+
+        <!-- SEARCH BAR -->
 
         <LinearLayout
+            android:id="@+id/searchContainer"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="22dp"
+            android:background="@drawable/bg_search_bar"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="16dp"
+            android:paddingEnd="12dp">
+
+            <ImageView
+                android:id="@+id/searchIcon"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:src="@android:drawable/ic_menu_search"
+                android:contentDescription="@string/search_icon_description"
+                app:tint="@color/folio_text"/>
+
+            <EditText
+                android:id="@+id/etBookSearch"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_marginStart="12dp"
+                android:ems="14"
+                android:gravity="center_vertical"
+                android:hint="@string/search_hint"
+                android:textSize="14sp"
+                android:textColor="@color/folio_text"
+                android:textColorHint="@color/folio_muted"
+                android:singleLine="true"
+                android:inputType="text"
+                android:imeOptions="actionSearch"
+                android:importantForAutofill="no"
+                android:background="@android:color/transparent"
+                android:padding="0dp"/>
+
+        </LinearLayout>
+
+
+        <!-- FEATURED CARD -->
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/featuredCard"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:orientation="vertical"
-            android:padding="8dp">
+            android:layout_marginTop="24dp"
+            app:cardCornerRadius="22dp"
+            app:cardElevation="3dp"
+            app:cardBackgroundColor="@color/folio_green_dark">
 
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:orientation="vertical"
-                android:layout_gravity="center_horizontal"
-                android:padding="8dp">
+                android:padding="22dp">
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_gravity="end"
-                    android:text="Welcome Back!"
-                    android:textSize="24sp"
-                    android:textStyle="bold" />
+                    android:text="@string/hero_label"
+                    android:textSize="11sp"
+                    android:letterSpacing="0.15"
+                    android:textStyle="bold"
+                    android:textColor="@color/folio_mint"/>
 
                 <TextView
-                    android:layout_width="wrap_content"
+                    android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="Discover your next favourite book"
-                    android:gravity="end"
-                    android:textSize="14sp"
-                    android:textColor="#777777"/>
+                    android:layout_marginTop="15dp"
+                    android:text="@string/hero_title"
+                    android:textSize="23sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/white"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="@string/hero_subtitle"
+                    android:textSize="13sp"
+                    android:textColor="@color/folio_mint"/>
+
             </LinearLayout>
 
-            <androidx.cardview.widget.CardView
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginHorizontal="4dp"
-                android:layout_marginTop="30dp"
-                app:cardCornerRadius="12dp"
-                app:cardElevation="4dp"
-                app:cardBackgroundColor="#FFFFFF">
+        </androidx.cardview.widget.CardView>
 
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:orientation="vertical"
-                    android:gravity="center_vertical">
 
-                    <ImageView
-                        android:layout_width="12dp"
-                        android:layout_height="12dp"
-                        android:layout_margin="8dp"
-                        android:contentDescription="Search icon"/>
+        <!-- GENRES -->
 
-                    <EditText
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:hint="Search books..."
-                        android:singleLine="false"
-                        android:textSize="14sp"
-                        android:background="@android:color/transparent"/>
-                </LinearLayout>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:text="@string/genres_title"
+            android:textSize="21sp"
+            android:textStyle="bold"
+            android:textColor="@color/folio_text"/>
 
-            </androidx.cardview.widget.CardView>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:text="@string/genres_subtitle"
+            android:textSize="13sp"
+            android:textColor="@color/folio_muted"/>
 
-            <TextView
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:scrollbars="none"
+            android:fillViewport="false">
+
+            <LinearLayout
+                android:id="@+id/genreContainer"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="100dp"
-                android:layout_marginBottom="12dp"
-                android:text="Explore Genres"
-                android:textSize="20sp"
-                android:textStyle="bold"
-                android:textColor="#DDDDDD"/>
+                android:orientation="horizontal">
 
-            <HorizontalScrollView
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:scrollbars="vertical"
-                android:fillViewport="true">
-
-                <LinearLayout
-                    android:id="@+id/genreContainer"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:orientation="vertical"
-                    android:padding="4dp">
-
-                    <Button
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:layout_margin="6dp"
-                        android:text="Action"
-                        android:textColor="#FFFFFF"
-                        android:background="#F26B3A"/>
-
-
-                    <TextView
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:layout_margin="6dp"
-                        android:padding="10dp"
-                        android:text="Fantasy"
-                        android:textColor="#FFFFFF"
-                        android:background="#F26B3A"/>
-
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:layout_margin="6dp"
-                        android:layout_gravity="end"
-                        android:padding="10dp"
-                        android:text="Mystery"
-                        android:textColor="#FFFFFF"
-                        android:background="#F26B3A"/>
-
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:layout_margin="6dp"
-                        android:padding="1dp"
-                        android:text="Romance"
-                        android:textColor="#FFFFFF"
-                        android:background="#F26B3A"/>
-
-                </LinearLayout>
-            </HorizontalScrollView>
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="24dp"
-                android:text="Popular Books"
-                android:textSize="20sp"
-                android:textColor="#2B2421"/>
-
-            <HorizontalScrollView
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:scrollbars="vertical">
-
-                <LinearLayout
+                <TextView
+                    android:id="@+id/genreAction"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:orientation="horizontal">
+                    android:layout_marginEnd="10dp"
+                    android:text="@string/genre_action"
+                    android:textColor="@color/white"
+                    android:textStyle="bold"
+                    android:background="@drawable/bg_genre_selected"/>
 
-                    <ImageView
-                        android:layout_width="250dp"
-                        android:layout_height="300dp"
-                        android:layout_margin="8dp"
-                        android:src="@drawable/book1"
-                        android:scaleType="fitXY" />
-
-                    <ImageView
-                        android:layout_width="120dp"
-                        android:layout_height="180dp"
-                        android:layout_margin="8dp"
-                        android:src="@drawable/book2"
-                        android:scaleType="centerCrop" />
-
-                    <ImageView
-                        android:layout_width="120dp"
-                        android:layout_height="180dp"
-                        android:layout_margin="8dp"
-                        android:src="@drawable/book3"
-                        android:scaleType="centerCrop" />
-
-                </LinearLayout>
-            </HorizontalScrollView>
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="24dp"
-                android:layout_marginBottom="8dp"
-                android:text="You May Like"
-                android:textSize="20sp"
-                android:textStyle="bold"
-                android:textColor="#2B2421"/>
-
-            <HorizontalScrollView
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content">
-
-                <LinearLayout
+                <TextView
+                    android:id="@+id/genreFantasy"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:orientation="horizontal">
+                    android:layout_marginEnd="10dp"
+                    android:text="@string/genre_fantasy"
+                    android:textColor="@color/folio_text"
+                    android:background="@drawable/bg_genre_chip"/>
 
-                    <ImageView
-                        android:layout_width="120dp"
-                        android:layout_height="180dp"
-                        android:layout_margin="8dp"
-                        android:src="@drawable/book4"
-                        android:scaleType="centerCrop"
-                        android:contentDescription="Book cover"/>
+                <TextView
+                    android:id="@+id/genreMystery"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="10dp"
+                    android:text="@string/genre_mystery"
+                    android:textColor="@color/folio_text"
+                    android:background="@drawable/bg_genre_chip"/>
 
-                    <ImageView
-                        android:layout_width="120dp"
-                        android:layout_height="180dp"
-                        android:layout_margin="8dp"
-                        android:src="@drawable/book5"
-                        android:scaleType="centerCrop" />
+                <TextView
+                    android:id="@+id/genreRomance"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/genre_romance"
+                    android:textColor="@color/folio_text"
+                    android:background="@drawable/bg_genre_chip"/>
 
-                    <ImageView
-                        android:layout_width="120dp"
-                        android:layout_height="180dp"
-                        android:layout_margin="8dp"
-                        android:src="@drawable/book6"
-                        android:scaleType="centerCrop" />
+            </LinearLayout>
 
-                </LinearLayout>
-            </HorizontalScrollView>
+        </HorizontalScrollView>
+
+
+        <!-- POPULAR BOOKS HEADER -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/popular_title"
+                android:textSize="21sp"
+                android:textStyle="bold"
+                android:textColor="@color/folio_text"/>
 
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="24dp"
-                android:layout_marginBottom="8dp"
-                android:text="Recently Added"
-                android:textSize="20sp"
+                android:text="@string/see_all"
+                android:textSize="12sp"
                 android:textStyle="bold"
-                android:textColor="#2B2421"/>
-
-            <HorizontalScrollView
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:scrollbars="vertical">
-
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:orientation="horizontal">
-
-                    <ImageView
-                        android:layout_width="0dp"
-                        android:layout_height="200dp"
-                        android:layout_weight="1"
-                        android:layout_margin="8dp"
-                        android:src="@drawable/book7"
-                        android:scaleType="centerCrop"/>
-
-                    <ImageView
-                        android:layout_width="0dp"
-                        android:layout_height="200dp"
-                        android:layout_weight="1"
-                        android:layout_margin="8dp"
-                        android:src="@drawable/book8"
-                        android:scaleType="centerCrop"/>
-
-                    <ImageView
-                        android:layout_width="0dp"
-                        android:layout_height="200dp"
-                        android:layout_weight="1"
-                        android:layout_margin="8dp"
-                        android:src="@drawable/book9"
-                        android:scaleType="centerCrop"/>
-
-                </LinearLayout>
-            </HorizontalScrollView>
+                android:textColor="@color/folio_green"/>
 
         </LinearLayout>
-    </ScrollView>
 
-</LinearLayout>
+
+        <!-- POPULAR BOOKS -->
+
+        <HorizontalScrollView
+            android:id="@+id/popularBooksScroll"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="124dp"
+                    android:layout_height="184dp"
+                    android:layout_marginEnd="12dp"
+                    app:cardCornerRadius="12dp"
+                    app:cardElevation="3dp"
+                    app:cardBackgroundColor="@color/folio_green"
+                    app:contentPadding="2dp">
+
+                    <ImageView
+                        android:id="@+id/book1"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:src="@drawable/book1"
+                        android:scaleType="fitCenter"
+                        android:contentDescription="@string/book1_description"/>
+
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="124dp"
+                    android:layout_height="184dp"
+                    android:layout_marginEnd="12dp"
+                    app:cardCornerRadius="12dp"
+                    app:cardElevation="3dp"
+                    app:cardBackgroundColor="@color/folio_green"
+                    app:contentPadding="2dp">
+
+                    <ImageView
+                        android:id="@+id/book2"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:src="@drawable/book2"
+                        android:scaleType="fitCenter"
+                        android:contentDescription="@string/book2_description"/>
+
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="124dp"
+                    android:layout_height="184dp"
+                    android:layout_marginEnd="12dp"
+                    app:cardCornerRadius="12dp"
+                    app:cardElevation="3dp"
+                    app:cardBackgroundColor="@color/folio_green"
+                    app:contentPadding="2dp">
+
+                    <ImageView
+                        android:id="@+id/book3"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:src="@drawable/book3"
+                        android:scaleType="fitCenter"
+                        android:contentDescription="@string/book3_description"/>
+
+                </androidx.cardview.widget.CardView>
+
+            </LinearLayout>
+
+        </HorizontalScrollView>
+
+
+        <!-- YOU MAY LIKE HEADER -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/recommendation_title"
+                android:textSize="21sp"
+                android:textStyle="bold"
+                android:textColor="@color/folio_text"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/see_all"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:textColor="@color/folio_green"/>
+
+        </LinearLayout>
+
+
+        <!-- RECOMMENDED BOOKS -->
+
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="124dp"
+                    android:layout_height="184dp"
+                    android:layout_marginEnd="12dp"
+                    app:cardCornerRadius="12dp"
+                    app:cardElevation="3dp"
+                    app:cardBackgroundColor="@color/folio_green"
+                    app:contentPadding="2dp">
+
+                    <ImageView
+                        android:id="@+id/book4"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:src="@drawable/book4"
+                        android:scaleType="fitCenter"
+                        android:contentDescription="@string/book4_description"/>
+
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="124dp"
+                    android:layout_height="184dp"
+                    android:layout_marginEnd="12dp"
+                    app:cardCornerRadius="12dp"
+                    app:cardElevation="3dp"
+                    app:cardBackgroundColor="@color/folio_green"
+                    app:contentPadding="2dp">
+
+                    <ImageView
+                        android:id="@+id/book5"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:src="@drawable/book5"
+                        android:scaleType="fitCenter"
+                        android:contentDescription="@string/book5_description"/>
+
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="124dp"
+                    android:layout_height="184dp"
+                    android:layout_marginEnd="12dp"
+                    app:cardCornerRadius="12dp"
+                    app:cardElevation="3dp"
+                    app:cardBackgroundColor="@color/folio_green"
+                    app:contentPadding="2dp">
+
+                    <ImageView
+                        android:id="@+id/book6"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:src="@drawable/book6"
+                        android:scaleType="fitCenter"
+                        android:contentDescription="@string/book6_description"/>
+
+                </androidx.cardview.widget.CardView>
+
+            </LinearLayout>
+
+        </HorizontalScrollView>
+
+
+        <!-- RECENTLY ADDED HEADER -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/recent_title"
+                android:textSize="21sp"
+                android:textStyle="bold"
+                android:textColor="@color/folio_text"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/see_all"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:textColor="@color/folio_green"/>
+
+        </LinearLayout>
+
+
+        <!-- RECENTLY ADDED BOOKS -->
+
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="124dp"
+                    android:layout_height="184dp"
+                    android:layout_marginEnd="12dp"
+                    app:cardCornerRadius="12dp"
+                    app:cardElevation="3dp"
+                    app:cardBackgroundColor="@color/folio_green"
+                    app:contentPadding="2dp">
+
+                    <ImageView
+                        android:id="@+id/book7"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:src="@drawable/book7"
+                        android:scaleType="fitCenter"
+                        android:contentDescription="@string/book7_description"/>
+
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="124dp"
+                    android:layout_height="184dp"
+                    android:layout_marginEnd="12dp"
+                    app:cardCornerRadius="12dp"
+                    app:cardElevation="3dp"
+                    app:cardBackgroundColor="@color/folio_green"
+                    app:contentPadding="2dp">
+
+                    <ImageView
+                        android:id="@+id/book8"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:src="@drawable/book8"
+                        android:scaleType="fitCenter"
+                        android:contentDescription="@string/book8_description"/>
+
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="124dp"
+                    android:layout_height="184dp"
+                    android:layout_marginEnd="12dp"
+                    app:cardCornerRadius="12dp"
+                    app:cardElevation="3dp"
+                    app:cardBackgroundColor="@color/folio_green"
+                    app:contentPadding="2dp">
+
+                    <ImageView
+                        android:id="@+id/book9"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:src="@drawable/book9"
+                        android:scaleType="fitCenter"
+                        android:contentDescription="@string/book9_description"/>
+
+                </androidx.cardview.widget.CardView>
+
+            </LinearLayout>
+
+        </HorizontalScrollView>
+
+    </LinearLayout>
+
+</ScrollView>
