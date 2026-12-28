@@ -1,3 +1,58 @@
 <resources>
-    <string name="app_name">AppUIAssignment1</string>
+    <string name="app_name">Character Profile</string>
+    <string name="header_title">Character Profile</string>
+    <string name="header_subtitle">Stats, skills and equipped gear</string>
+
+    <string name="character_name">Kairo Shin</string>
+    <string name="character_class">Wind Warrior</string>
+    <string name="character_level">Level 42</string>
+    <string name="character_avatar_desc">Avatar image of Kairo Shin</string>
+    <string name="xp_label">XP 620 / 1000</string>
+    <string name="xp_percent">62%</string>
+
+    <string name="stat_atk_label">ATK</string>
+    <string name="stat_atk_val">85</string>
+    <string name="stat_def_label">DEF</string>
+    <string name="stat_def_val">60</string>
+    <string name="stat_spd_label">SPD</string>
+    <string name="stat_spd_val">90</string>
+
+    <string name="section_bio">Character Biography</string>
+    <string name="character_bio">A young wanderer from the windy plains who trains in gale magic. Fast, agile, and always looking for adventure.</string>
+
+    <string name="section_skills">Special Skills</string>
+    <string name="skills_count">4 skills</string>
+    <string name="btn_level_up">+ Level Up</string>
+
+    <string name="skill_1_name">Gale Slash</string>
+    <string name="skill_1_desc">Deals 120 wind damage</string>
+    <string name="skill_2_name">Wind Shield</string>
+    <string name="skill_2_desc">Blocks 80 damage</string>
+    <string name="skill_3_name">Cyclone Dash</string>
+    <string name="skill_3_desc">Speed +50% for 5s</string>
+    <string name="skill_4_name">Tempest Leap</string>
+    <string name="skill_4_desc">Leaps over obstacles</string>
+
+    <string name="section_equipment">Equipment</string>
+    <string name="equipment_count">4 items</string>
+
+    <string name="eq_1_name">Storm Sword</string>
+    <string name="eq_1_type">Weapon</string>
+    <string name="eq_1_stat">Atk +25</string>
+
+    <string name="eq_2_name">Wind Cloak</string>
+    <string name="eq_2_type">Armour</string>
+    <string name="eq_2_stat">Def +15</string>
+
+    <string name="eq_3_name">Gale Boots</string>
+    <string name="eq_3_type">Boots</string>
+    <string name="eq_3_stat">Spd +20</string>
+
+    <string name="eq_4_name">Zephyr Ring</string>
+    <string name="eq_4_type">Accessory</string>
+    <string name="eq_4_stat">Crit +10%</string>
+
+    <string name="btn_share">Share</string>
+    <string name="btn_favorite">Favourite</string>
+    <string name="icon_desc">Icon</string>
 </resources>
