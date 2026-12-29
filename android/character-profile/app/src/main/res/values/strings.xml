@@ -1,3 +1,7 @@
 <resources>
     <string name="app_name">AppUIAssignment1</string>
+    <string name="character_profile">Character Profile</string>
+    <string name="valen_name">Valen Blackwood</string>
+    <string name="valen_class">Vanguard Warrior</string>
+    <string name="valen_level">Level: 42</string>
 </resources>
