@@ -1,3 +1,35 @@
 <resources>
     <string name="app_name">AppUIAssignment1</string>
+    <string name="character_name">Barbarian King</string>
+    <string name="class_name">Class: Melee Strength Hero</string>
+    <string name="level">Level: 110</string>
+    <string name="equipment_heading">Equipment</string>
+    <string name="character_biography_heading">Character Biography</string>
+    <string name="special_skills_heading">Special Skills</string>
+    <string name="biography_text">The biggest and bravest of all barbarians. This colossal menace soaks up huge amounts of damage, smashes anything in his path with his massive sword, and fiercely guards his territory when defending.</string>
+    <string name="eq_img1">Equipment image 1</string>
+    <string name="eq_img2">Equipment image 2</string>
+    <string name="eq_img3">Equipment image 3</string>
+    <string name="eq_img4">Equipment image 4</string>
+    <string name="equipment1">Giant Gauntlet (Area Splash + Damage Reduction)</string>
+    <string name="equipment2">Spiky Ball (Bouncing Projectile Damage)</string>
+    <string name="equipment3">Earthquake Boots (Wall Destruction + Shockwave)</string>
+    <string name="equipment4">Rage Vial (Damage and Speed Boost)</string>
+    <string name="sk_img1">Skill image 1</string>
+    <string name="sk_img2">Skill image 2</string>
+    <string name="sk_img3">Skill image 3</string>
+    <string name="sk_img4">Skill image 4</string>
+    <string name="skill1">Iron Fist</string>
+    <string name="skill2">Giant Growth</string>
+    <string name="skill3">Seismic Slam</string>
+    <string name="skill4">Spiky Ricochet</string>
+    <string name="s_desc1">Recovers health and boosts damage and speed</string>
+    <string name="s_desc2">Enlarges size and adds splash damage to attacks</string>
+    <string name="s_desc3">Shatters surrounding walls and damages nearby buildings</string>
+    <string name="s_desc4">Launches a spiked ball that bounces across multiple targets</string>
+    <string name="character_profile_heading">Character Profile</string>
+    <string name="profile_picture">Profile Picture</string>
+    <string name="level_up">Upgrade</string>
+    <string name="share">Share</string>
+    <string name="favorite">Favorite</string>
 </resources>
