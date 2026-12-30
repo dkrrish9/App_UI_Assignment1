@@ -12,6 +12,7 @@
     tools:context=".MainActivity">
 
     <LinearLayout
+        android:id="@+id/wholeScreen"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="vertical"
@@ -20,18 +21,46 @@
         android:paddingEnd="20dp"
         android:paddingBottom="28dp">
 
+        <!-- Greeting -->
+        <LinearLayout
+            android:id="@+id/greeting"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
 
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/greetingText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="7dp"
+                    android:fontFamily="monospace"
+                    android:text="सुप्रभात!"
+                    android:textColor="@color/nexora_text"
+                    android:textSize="36sp"
+                    android:textStyle="bold" />
+
+            </LinearLayout>
+        </LinearLayout>
 
         <!-- Weather chip -->
         <androidx.cardview.widget.CardView
+            android:id="@+id/weatherCard"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginTop="-18dp"
-            android:layout_gravity="end"
-            android:translationY="-28dp"
+            android:layout_gravity="start"
+            android:layout_marginTop="10dp"
+            android:outlineAmbientShadowColor="@color/nexora_shadow_color"
+            android:outlineSpotShadowColor="@color/nexora_shadow_color"
             app:cardBackgroundColor="@color/nexora_surface"
             app:cardCornerRadius="24dp"
-            app:cardElevation="0dp">
+            app:cardElevation="2dp">
 
             <LinearLayout
                 android:layout_width="wrap_content"
@@ -43,32 +72,37 @@
                 android:paddingBottom="7dp">
 
                 <ImageView
+                    android:id="@+id/weatherIcon"
                     android:layout_width="17dp"
                     android:layout_height="17dp"
                     android:src="@android:drawable/ic_menu_day"
-                    app:tint="@color/nexora_ochre"/>
+                    app:tint="@color/nexora_ochre" />
 
                 <TextView
+                    android:id="@+id/weatherInfo"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginStart="7dp"
-                    android:text="28°C · Pleasant day"
+                    android:fontFamily="monospace"
+                    android:text="14°C · Frigid day"
                     android:textColor="@color/nexora_cocoa"
-                    android:textSize="12sp"
-                    android:textStyle="bold"/>
+                    android:textSize="10sp"
+                    android:textStyle="bold" />
 
             </LinearLayout>
         </androidx.cardview.widget.CardView>
 
         <!-- Feature / welcome card -->
         <androidx.cardview.widget.CardView
+            android:id="@+id/welcomeCard"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="-25dp"
-            android:translationX="18dp"
+            android:layout_marginTop="10dp"
+            android:outlineAmbientShadowColor="@color/nexora_shadow_color"
+            android:outlineSpotShadowColor="@color/nexora_shadow_color"
             app:cardBackgroundColor="@color/nexora_coffee"
             app:cardCornerRadius="22dp"
-            app:cardElevation="2dp">
+            app:cardElevation="7dp">
 
             <LinearLayout
                 android:layout_width="match_parent"
@@ -77,63 +111,73 @@
                 android:padding="20dp">
 
                 <TextView
-                    android:layout_width="match_parent"
+                    android:id="@+id/welcomeTopText"
+                    android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="7dp"
-                    android:text="Classes, campus updates and student life — all in one place."
-                    android:textColor="#E8D8CB"
-                    android:textSize="12sp"/>
+                    android:fontFamily="monospace"
+                    android:letterSpacing="0.12"
+                    android:text="YOUR CAMPUS, SEAMLESSLY CONNECTED"
+                    android:textColor="@color/nexora_welTop"
+                    android:textSize="10sp"
+                    android:textStyle="bold" />
+
                 <TextView
+                    android:id="@+id/welcomeMidText"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="9dp"
-                    android:text="Everything you need,\none campus away."
-                    android:textColor="#FFFAF5"
+                    android:fontFamily="monospace"
+                    android:text="Your whole world,\none campus wide."
+                    android:textColor="@color/nexora_welMid"
                     android:textSize="22sp"
-                    android:fontFamily="sans-serif"
-                    android:textStyle="bold"/>
+                    android:textStyle="bold" />
+
                 <TextView
-                    android:layout_width="wrap_content"
+                    android:id="@+id/welcomeLowText"
+                    android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:letterSpacing="0.12"
-                    android:text="YOUR CAMPUS, CONNECTED"
-                    android:textColor="#DDBB9F"
-                    android:textSize="10sp"
-                    android:textStyle="bold"/>
+                    android:layout_marginTop="7dp"
+                    android:fontFamily="monospace"
+                    android:text="Classes, campus updates and student life — all at your fingertips."
+                    android:textColor="@color/nexora_welLow"
+                    android:textSize="8sp" />
 
             </LinearLayout>
         </androidx.cardview.widget.CardView>
 
         <!-- Quick actions heading -->
         <LinearLayout
+            android:id="@+id/quickAction"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="5dp"
+            android:layout_marginTop="16dp"
             android:layout_marginBottom="14dp"
-            android:translationX="25dp"
             android:gravity="center_vertical"
             android:orientation="horizontal">
 
             <TextView
+                android:id="@+id/QaTitle"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
+                android:fontFamily="monospace"
                 android:text="Quick actions"
                 android:textColor="@color/nexora_text"
                 android:textSize="19sp"
-                android:textStyle="bold"/>
+                android:textStyle="bold" />
 
         </LinearLayout>
 
         <!-- Quick actions row 1 -->
         <LinearLayout
+            android:id="@+id/QaRow1"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="-25dp"
             android:orientation="horizontal">
 
             <!-- timetable -->
             <LinearLayout
+                android:id="@+id/timetable"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
@@ -143,16 +187,18 @@
                 <androidx.cardview.widget.CardView
                     android:layout_width="58dp"
                     android:layout_height="58dp"
+                    android:outlineAmbientShadowColor="@color/nexora_shadow_color"
+                    android:outlineSpotShadowColor="@color/nexora_shadow_color"
                     app:cardBackgroundColor="@color/nexora_icon_cream"
                     app:cardCornerRadius="18dp"
-                    app:cardElevation="0dp">
+                    app:cardElevation="3dp">
 
                     <ImageView
                         android:layout_width="match_parent"
                         android:layout_height="match_parent"
                         android:padding="16dp"
                         android:src="@android:drawable/ic_menu_my_calendar"
-                        app:tint="@color/nexora_coffee"/>
+                        app:tint="@color/nexora_coffee" />
 
                 </androidx.cardview.widget.CardView>
 
@@ -160,15 +206,17 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="8dp"
+                    android:fontFamily="monospace"
                     android:text="Timetable"
                     android:textColor="@color/nexora_text"
                     android:textSize="11sp"
-                    android:textStyle="bold"/>
+                    android:textStyle="bold" />
 
             </LinearLayout>
 
             <!-- mess -->
             <LinearLayout
+                android:id="@+id/mess"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
@@ -178,16 +226,18 @@
                 <androidx.cardview.widget.CardView
                     android:layout_width="58dp"
                     android:layout_height="58dp"
+                    android:outlineAmbientShadowColor="@color/nexora_shadow_color"
+                    android:outlineSpotShadowColor="@color/nexora_shadow_color"
                     app:cardBackgroundColor="@color/nexora_icon_ochre"
                     app:cardCornerRadius="18dp"
-                    app:cardElevation="0dp">
+                    app:cardElevation="3dp">
 
                     <ImageView
                         android:layout_width="match_parent"
                         android:layout_height="match_parent"
                         android:padding="16dp"
                         android:src="@android:drawable/ic_menu_agenda"
-                        app:tint="@color/nexora_ochre"/>
+                        app:tint="@color/nexora_ochre" />
 
                 </androidx.cardview.widget.CardView>
 
@@ -195,15 +245,17 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="8dp"
+                    android:fontFamily="monospace"
                     android:text="Mess"
                     android:textColor="@color/nexora_text"
                     android:textSize="11sp"
-                    android:textStyle="bold"/>
+                    android:textStyle="bold" />
 
             </LinearLayout>
 
             <!-- resources -->
             <LinearLayout
+                android:id="@+id/resources"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
@@ -213,16 +265,18 @@
                 <androidx.cardview.widget.CardView
                     android:layout_width="58dp"
                     android:layout_height="58dp"
+                    android:outlineAmbientShadowColor="@color/nexora_shadow_color"
+                    android:outlineSpotShadowColor="@color/nexora_shadow_color"
                     app:cardBackgroundColor="@color/nexora_icon_sage"
                     app:cardCornerRadius="18dp"
-                    app:cardElevation="0dp">
+                    app:cardElevation="3dp">
 
                     <ImageView
                         android:layout_width="match_parent"
                         android:layout_height="match_parent"
                         android:padding="16dp"
                         android:src="@android:drawable/ic_menu_info_details"
-                        app:tint="@color/nexora_sage"/>
+                        app:tint="@color/nexora_sage" />
 
                 </androidx.cardview.widget.CardView>
 
@@ -230,15 +284,17 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="8dp"
+                    android:fontFamily="monospace"
                     android:text="Resources"
                     android:textColor="@color/nexora_text"
                     android:textSize="11sp"
-                    android:textStyle="bold"/>
+                    android:textStyle="bold" />
 
             </LinearLayout>
 
             <!-- tasks -->
             <LinearLayout
+                android:id="@+id/tasks"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
@@ -248,16 +304,18 @@
                 <androidx.cardview.widget.CardView
                     android:layout_width="58dp"
                     android:layout_height="58dp"
+                    android:outlineAmbientShadowColor="@color/nexora_shadow_color"
+                    android:outlineSpotShadowColor="@color/nexora_shadow_color"
                     app:cardBackgroundColor="@color/nexora_icon_clay"
                     app:cardCornerRadius="18dp"
-                    app:cardElevation="0dp">
+                    app:cardElevation="3dp">
 
                     <ImageView
                         android:layout_width="match_parent"
                         android:layout_height="match_parent"
                         android:padding="16dp"
                         android:src="@android:drawable/ic_menu_edit"
-                        app:tint="@color/nexora_clay"/>
+                        app:tint="@color/nexora_clay" />
 
                 </androidx.cardview.widget.CardView>
 
@@ -265,10 +323,11 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="8dp"
+                    android:fontFamily="monospace"
                     android:text="Tasks"
                     android:textColor="@color/nexora_text"
                     android:textSize="11sp"
-                    android:textStyle="bold"/>
+                    android:textStyle="bold" />
 
             </LinearLayout>
 
@@ -276,14 +335,15 @@
 
         <!-- Quick actions row 2 -->
         <LinearLayout
+            android:id="@+id/QaRow2"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="-38dp"
-            android:translationX="15dp"
+            android:layout_marginTop="12dp"
             android:orientation="horizontal">
 
             <!-- attendance -->
             <LinearLayout
+                android:id="@+id/attendance"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
@@ -293,16 +353,18 @@
                 <androidx.cardview.widget.CardView
                     android:layout_width="58dp"
                     android:layout_height="58dp"
+                    android:outlineAmbientShadowColor="@color/nexora_shadow_color"
+                    android:outlineSpotShadowColor="@color/nexora_shadow_color"
                     app:cardBackgroundColor="@color/nexora_icon_sage"
                     app:cardCornerRadius="18dp"
-                    app:cardElevation="0dp">
+                    app:cardElevation="3dp">
 
                     <ImageView
                         android:layout_width="match_parent"
                         android:layout_height="match_parent"
                         android:padding="16dp"
                         android:src="@android:drawable/checkbox_on_background"
-                        app:tint="@color/nexora_sage"/>
+                        app:tint="@color/nexora_sage" />
 
                 </androidx.cardview.widget.CardView>
 
@@ -310,15 +372,17 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="8dp"
+                    android:fontFamily="monospace"
                     android:text="Attendance"
                     android:textColor="@color/nexora_text"
                     android:textSize="11sp"
-                    android:textStyle="bold"/>
+                    android:textStyle="bold" />
 
             </LinearLayout>
 
             <!-- events -->
             <LinearLayout
+                android:id="@+id/events"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
@@ -328,16 +392,18 @@
                 <androidx.cardview.widget.CardView
                     android:layout_width="58dp"
                     android:layout_height="58dp"
+                    android:outlineAmbientShadowColor="@color/nexora_shadow_color"
+                    android:outlineSpotShadowColor="@color/nexora_shadow_color"
                     app:cardBackgroundColor="@color/nexora_icon_cream"
                     app:cardCornerRadius="18dp"
-                    app:cardElevation="0dp">
+                    app:cardElevation="3dp">
 
                     <ImageView
                         android:layout_width="match_parent"
                         android:layout_height="match_parent"
                         android:padding="16dp"
                         android:src="@android:drawable/ic_menu_today"
-                        app:tint="@color/nexora_coffee_light"/>
+                        app:tint="@color/nexora_coffee_light" />
 
                 </androidx.cardview.widget.CardView>
 
@@ -345,15 +411,17 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="8dp"
+                    android:fontFamily="monospace"
                     android:text="Events"
                     android:textColor="@color/nexora_text"
                     android:textSize="11sp"
-                    android:textStyle="bold"/>
+                    android:textStyle="bold" />
 
             </LinearLayout>
 
             <!-- lost and found -->
             <LinearLayout
+                android:id="@+id/lostNfound"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
@@ -363,16 +431,18 @@
                 <androidx.cardview.widget.CardView
                     android:layout_width="58dp"
                     android:layout_height="58dp"
+                    android:outlineAmbientShadowColor="@color/nexora_shadow_color"
+                    android:outlineSpotShadowColor="@color/nexora_shadow_color"
                     app:cardBackgroundColor="@color/nexora_icon_clay"
                     app:cardCornerRadius="18dp"
-                    app:cardElevation="0dp">
+                    app:cardElevation="3dp">
 
                     <ImageView
                         android:layout_width="match_parent"
                         android:layout_height="match_parent"
                         android:padding="16dp"
                         android:src="@android:drawable/ic_menu_search"
-                        app:tint="@color/nexora_clay"/>
+                        app:tint="@color/nexora_clay" />
 
                 </androidx.cardview.widget.CardView>
 
@@ -380,15 +450,17 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="8dp"
+                    android:fontFamily="monospace"
                     android:text="Lost &amp; Found"
                     android:textColor="@color/nexora_text"
                     android:textSize="10sp"
-                    android:textStyle="bold"/>
+                    android:textStyle="bold" />
 
             </LinearLayout>
 
             <!-- settings -->
             <LinearLayout
+                android:id="@+id/settings"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
@@ -398,16 +470,18 @@
                 <androidx.cardview.widget.CardView
                     android:layout_width="58dp"
                     android:layout_height="58dp"
+                    android:outlineAmbientShadowColor="@color/nexora_shadow_color"
+                    android:outlineSpotShadowColor="@color/nexora_shadow_color"
                     app:cardBackgroundColor="@color/nexora_icon_taupe"
                     app:cardCornerRadius="18dp"
-                    app:cardElevation="0dp">
+                    app:cardElevation="3dp">
 
                     <ImageView
                         android:layout_width="match_parent"
                         android:layout_height="match_parent"
                         android:padding="16dp"
                         android:src="@android:drawable/ic_menu_preferences"
-                        app:tint="@color/nexora_cocoa"/>
+                        app:tint="@color/nexora_cocoa" />
 
                 </androidx.cardview.widget.CardView>
 
@@ -415,10 +489,11 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="8dp"
+                    android:fontFamily="monospace"
                     android:text="Settings"
                     android:textColor="@color/nexora_text"
                     android:textSize="11sp"
-                    android:textStyle="bold"/>
+                    android:textStyle="bold" />
 
             </LinearLayout>
 
@@ -426,43 +501,50 @@
 
         <!-- Announcements -->
         <LinearLayout
+            android:id="@+id/announcements"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="-12dp"
-            android:layout_marginBottom="13dp"
-            android:translationX="-18dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="10dp"
             android:gravity="center_vertical"
             android:orientation="horizontal">
 
             <TextView
+                android:id="@+id/announcementsTitle"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
+                android:fontFamily="monospace"
                 android:text="Latest announcements"
                 android:textColor="@color/nexora_text"
                 android:textSize="19sp"
-                android:textStyle="bold"/>
+                android:textStyle="bold" />
 
         </LinearLayout>
 
         <HorizontalScrollView
+            android:id="@+id/scrollAnno"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
+            android:layout_height="150dp"
             android:clipToPadding="false"
             android:scrollbars="none">
 
             <LinearLayout
+                android:id="@+id/listAnno"
                 android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
+                android:layout_height="match_parent"
                 android:orientation="horizontal"
                 android:paddingBottom="4dp">
 
                 <androidx.cardview.widget.CardView
+                    android:id="@+id/annoCard1"
                     android:layout_width="255dp"
-                    android:layout_height="142dp"
+                    android:layout_height="130dp"
+                    android:outlineAmbientShadowColor="@color/nexora_shadow_color"
+                    android:outlineSpotShadowColor="@color/nexora_shadow_color"
                     app:cardBackgroundColor="@color/nexora_surface"
                     app:cardCornerRadius="18dp"
-                    app:cardElevation="1dp">
+                    app:cardElevation="5dp">
 
                     <LinearLayout
                         android:layout_width="match_parent"
@@ -474,6 +556,7 @@
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:background="@drawable/bg_nexora_badge"
+                            android:fontFamily="monospace"
                             android:paddingStart="9dp"
                             android:paddingTop="5dp"
                             android:paddingEnd="9dp"
@@ -481,36 +564,40 @@
                             android:text="ACADEMIC SECTION · 2H AGO"
                             android:textColor="@color/nexora_coffee"
                             android:textSize="9sp"
-                            android:textStyle="bold"/>
+                            android:textStyle="bold" />
 
                         <TextView
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:layout_marginTop="12dp"
-                            android:text="Mid-Semester Exam Date Sheet Released"
+                            android:fontFamily="monospace"
+                            android:text="End-Semester Exam Date Sheet Released"
                             android:textColor="@color/nexora_text"
                             android:textSize="15sp"
-                            android:textStyle="bold"/>
+                            android:textStyle="bold" />
 
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:layout_marginTop="6dp"
+                            android:fontFamily="monospace"
                             android:text="Tap to view the latest academic update"
                             android:textColor="@color/nexora_muted"
-                            android:textSize="10sp"/>
+                            android:textSize="9sp" />
 
                     </LinearLayout>
                 </androidx.cardview.widget.CardView>
 
                 <androidx.cardview.widget.CardView
+                    android:id="@+id/annoCard2"
                     android:layout_width="255dp"
-                    android:layout_height="142dp"
-                    android:layout_marginStart="-85dp"
-                    android:translationY="25dp"
+                    android:layout_height="130dp"
+                    android:layout_marginStart="10dp"
+                    android:outlineAmbientShadowColor="@color/nexora_shadow_color"
+                    android:outlineSpotShadowColor="@color/nexora_shadow_color"
                     app:cardBackgroundColor="@color/nexora_surface"
                     app:cardCornerRadius="18dp"
-                    app:cardElevation="1dp">
+                    app:cardElevation="5dp">
 
                     <LinearLayout
                         android:layout_width="match_parent"
@@ -522,6 +609,7 @@
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:background="@drawable/bg_nexora_badge"
+                            android:fontFamily="monospace"
                             android:paddingStart="9dp"
                             android:paddingTop="5dp"
                             android:paddingEnd="9dp"
@@ -529,24 +617,26 @@
                             android:text="LIBRARY · 5H AGO"
                             android:textColor="@color/nexora_coffee"
                             android:textSize="9sp"
-                            android:textStyle="bold"/>
+                            android:textStyle="bold" />
 
                         <TextView
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:layout_marginTop="12dp"
+                            android:fontFamily="monospace"
                             android:text="Library will remain closed on Sunday"
                             android:textColor="@color/nexora_text"
                             android:textSize="15sp"
-                            android:textStyle="bold"/>
+                            android:textStyle="bold" />
 
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:layout_marginTop="6dp"
+                            android:fontFamily="monospace"
                             android:text="Plan your study time accordingly"
                             android:textColor="@color/nexora_muted"
-                            android:textSize="10sp"/>
+                            android:textSize="9sp" />
 
                     </LinearLayout>
                 </androidx.cardview.widget.CardView>
@@ -556,24 +646,26 @@
 
         <!-- Today's classes -->
         <TextView
+            android:id="@+id/todayClassTitle"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginTop="5dp"
+            android:layout_marginTop="16dp"
             android:layout_marginBottom="13dp"
-            android:translationX="35dp"
+            android:fontFamily="monospace"
             android:text="Today's classes"
             android:textColor="@color/nexora_text"
             android:textSize="19sp"
-            android:textStyle="bold"/>
+            android:textStyle="bold" />
 
         <androidx.cardview.widget.CardView
+            android:id="@+id/TCcard"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="-22dp"
-            android:translationX="-12dp"
+            android:outlineAmbientShadowColor="@color/nexora_shadow_color"
+            android:outlineSpotShadowColor="@color/nexora_shadow_color"
             app:cardBackgroundColor="@color/nexora_surface"
             app:cardCornerRadius="20dp"
-            app:cardElevation="1dp">
+            app:cardElevation="5dp">
 
             <LinearLayout
                 android:layout_width="match_parent"
@@ -582,66 +674,73 @@
 
                 <!-- Class 1 -->
                 <LinearLayout
+                    android:id="@+id/TCrow1"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:gravity="center_vertical"
-                    android:paddingStart="17dp"
-                    android:paddingTop="17dp"
-                    android:paddingEnd="17dp"
-                    android:paddingBottom="17dp">
+                    android:orientation="horizontal"
+                    android:padding="17dp">
 
                     <LinearLayout
-                        android:layout_width="125dp"
+                        android:layout_width="84dp"
                         android:layout_height="wrap_content"
                         android:orientation="vertical">
 
                         <TextView
+                            android:id="@+id/1stclassTime"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="09:00 AM"
+                            android:fontFamily="monospace"
+                            android:text="11:00 AM"
                             android:textColor="@color/nexora_coffee"
                             android:textSize="13sp"
-                            android:textStyle="bold"/>
+                            android:textStyle="bold" />
 
                         <TextView
+                            android:id="@+id/1stclassRoom"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:layout_marginTop="3dp"
-                            android:text="ROOM 302"
+                            android:fontFamily="monospace"
+                            android:text="ROOM 120"
                             android:textColor="@color/nexora_muted"
                             android:textSize="9sp"
-                            android:textStyle="bold"/>
+                            android:textStyle="bold" />
 
                     </LinearLayout>
 
                     <View
-                        android:layout_width="3dp"
-                        android:layout_height="38dp"
-                        android:background="@color/nexora_clay"/>
+                        android:id="@+id/bar"
+                        android:layout_width="4dp"
+                        android:layout_height="40dp"
+                        android:background="@color/nexora_clay" />
 
                     <LinearLayout
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
                         android:layout_marginStart="14dp"
                         android:layout_weight="1"
-                        android:translationX="-40dp"
                         android:orientation="vertical">
 
                         <TextView
+                            android:id="@+id/1stclassSubject"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Data Structures"
+                            android:fontFamily="monospace"
+                            android:text="DBMS"
                             android:textColor="@color/nexora_text"
-                            android:textSize="14sp"
-                            android:textStyle="bold"/>
+                            android:textSize="12sp"
+                            android:textStyle="bold" />
 
                         <TextView
+                            android:id="@+id/1stclassFaculty"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:layout_marginTop="3dp"
-                            android:text="Dr. A. Sharma"
+                            android:layout_marginTop="5dp"
+                            android:fontFamily="monospace"
+                            android:text="Dr. S. Jain"
                             android:textColor="@color/nexora_muted"
-                            android:textSize="11sp"/>
+                            android:textSize="9sp" />
 
                     </LinearLayout>
 
@@ -650,60 +749,36 @@
                 <View
                     android:layout_width="match_parent"
                     android:layout_height="1dp"
-                    android:background="@color/nexora_divider"/>
+                    android:background="@color/nexora_divider" />
 
                 <TextView
+                    android:id="@+id/viewFullTimetable"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
+                    android:fontFamily="monospace"
                     android:gravity="center"
+                    android:letterSpacing="0.06"
                     android:paddingTop="14dp"
                     android:paddingBottom="14dp"
                     android:text="VIEW FULL TIMETABLE →"
                     android:textColor="@color/nexora_coffee_light"
                     android:textSize="11sp"
-                    android:textStyle="bold"
-                    android:letterSpacing="0.06"/>
+                    android:textStyle="bold" />
 
             </LinearLayout>
         </androidx.cardview.widget.CardView>
 
         <TextView
+            android:id="@+id/footer"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="18dp"
+            android:fontFamily="monospace"
             android:gravity="center"
-            android:translationY="-35dp"
-            android:translationX="30dp"
-            android:text="MADE FOR YOUR CAMPUS · NEXORA"
+            android:letterSpacing="0.12"
+            android:text="NEXORA · MADE FOR YOUR CAMPUS"
             android:textColor="@color/nexora_muted"
-            android:textSize="9sp"
-            android:letterSpacing="0.12"/>
-        <!-- Greeting -->
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:gravity="center_vertical"
-            android:orientation="horizontal">
-
-            <LinearLayout
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:orientation="vertical">
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="7dp"
-                    android:translationY="22dp"
-                    android:text="Good morning!"
-                    android:textColor="@color/nexora_text"
-                    android:textSize="26sp"
-                    android:fontFamily="sans-serif"
-                    android:textStyle="bold"/>
-
-            </LinearLayout>
-        </LinearLayout>
+            android:textSize="11sp" />
 
     </LinearLayout>
 
