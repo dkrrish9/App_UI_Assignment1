@@ -1,3 +1,18 @@
 <resources>
     <string name="app_name">My App</string>
+    <string name="books_welcome">Welcome Back!</string>
+    <string name="books_subtitle">Discover your next favourite book</string>
+    <string name="books_search">Search books…</string>
+    <string name="books_genres">Explore Genres</string>
+    <string name="books_action">Action</string>
+    <string name="books_fantasy">Fantasy</string>
+    <string name="books_mystery">Mystery</string>
+    <string name="books_romance">Romance</string>
+    <string name="books_popular">Popular Books</string>
+    <string name="books_recommended">You May Like</string>
+    <string name="books_recent">Recently Added</string>
+    <string name="books_search_icon">Search</string>
+    <string name="books_cover">Book cover</string>
+    <string name="books_atomic_cover">Atomic Habits cover</string>
+
 </resources>
