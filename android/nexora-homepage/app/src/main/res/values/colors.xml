@@ -21,4 +21,7 @@
     <color name="nexora_icon_taupe">#60C34B</color>
     <color name="nexora_badge">#0E4D03</color>
     <color name="nexora_shadow_color">#75FF5D</color>
+    <color name="nexora_welTop">#0D4002</color>
+    <color name="nexora_welMid">#FFFAF5</color>
+    <color name="nexora_welLow">#274E0E</color>
 </resources>
