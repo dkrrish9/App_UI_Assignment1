@@ -2,4 +2,18 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <color name="bg_top">#111C38</color>
+    <color name="bg_bottom">#060A14</color>
+    <color name="card_background">#16223D</color>
+    <color name="text_primary">#F1F6FF</color>
+    <color name="text_secondary">#9DB0CC</color>
+    <color name="text_body">#B7C5DB</color>
+    <color name="accent_cyan">#22D3EE</color>
+    <color name="accent_violet">#818CF8</color>
+    <color name="accent_soft">#2622D3EE</color>
+    <color name="on_accent">#04141F</color>
+    <color name="bar_track">#263554</color>
+    <color name="icon_tint">#9DB0CC</color>
+    <color name="ripple">#33FFFFFF</color>
 </resources>

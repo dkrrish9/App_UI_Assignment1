@@ -1,3 +1,38 @@
 <resources>
     <string name="app_name">AppUIAssignment1</string>
+
+
+    <string name="title_character_profile">Character Profile</string>
+    <string name="character_name">Kairo Shin</string>
+    <string name="character_class">Class: Wind Warrior</string>
+    <string name="character_level">Level: 42</string>
+    <string name="desc_character_portrait">Portrait of Kairo Shin</string>
+
+    <string name="section_equipment">Equipment</string>
+    <string name="item_storm_sword">Storm Sword (Atk +25)</string>
+    <string name="item_wind_cloak">Wind Cloak (Def +15)</string>
+    <string name="item_gale_boots">Gale Boots (Spd +20)</string>
+    <string name="item_zephyr_ring">Zephyr Ring (Crit +10%)</string>
+    <string name="desc_sword_icon">Sword icon</string>
+    <string name="desc_cloak_icon">Cloak icon</string>
+    <string name="desc_boots_icon">Boots icon</string>
+    <string name="desc_ring_icon">Ring icon</string>
+
+    <string name="section_biography">Character Biography</string>
+    <string name="biography_text">A young wanderer from the windy plains who trains in gale magic. Fast, agile, and always looking for adventure.</string>
+
+    <string name="section_skills">Special Skills</string>
+    <string name="skill_gale_slash">Gale Slash</string>
+    <string name="skill_gale_slash_desc">Deals 120 wind damage</string>
+    <string name="skill_wind_shield">Wind Shield</string>
+    <string name="skill_wind_shield_desc">Blocks 80 damage</string>
+    <string name="skill_cyclone_dash">Cyclone Dash</string>
+    <string name="skill_cyclone_dash_desc">Speed +50% for 5s</string>
+    <string name="skill_tempest_leap">Tempest Leap</string>
+    <string name="skill_tempest_leap_desc">Leaps over obstacles</string>
+    <string name="desc_skill_icon">Skill icon</string>
+
+    <string name="btn_level_up">+ Level Up</string>
+    <string name="btn_favorite">Favorite</string>
+    <string name="btn_share">Share</string>
 </resources>

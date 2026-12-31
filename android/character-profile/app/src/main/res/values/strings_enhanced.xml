@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="section_stats">Stats</string>
+    <string name="stat_atk">ATK</string>
+    <string name="stat_def">DEF</string>
+    <string name="stat_spd">SPD</string>
+    <string name="stat_atk_value">78</string>
+    <string name="stat_def_value">54</string>
+    <string name="stat_spd_value">92</string>
+    <string name="desc_stat_atk">Attack, 78 out of 100</string>
+    <string name="desc_stat_def">Defense, 54 out of 100</string>
+    <string name="desc_stat_spd">Speed, 92 out of 100</string>
+    <string name="element_wind">WIND</string>
+    <string name="xp_label">XP 3,200 / 5,000</string>
+    <string name="desc_xp">Experience, 64 percent to the next level</string>
+</resources>
