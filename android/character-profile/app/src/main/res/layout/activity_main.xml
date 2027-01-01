@@ -29,7 +29,8 @@
 
         <ScrollView
             android:layout_width="match_parent"
-            android:layout_height="wrap_content">
+            android:layout_height="0dp"
+            android:layout_weight="1">
 
             <LinearLayout
                 android:layout_width="match_parent"
@@ -61,7 +62,8 @@
                             android:layout_height="wrap_content"
                             android:layout_marginStart="12dp"
                             android:layout_weight="1"
-                            android:orientation="vertical">
+                            android:orientation="vertical"
+                            >
 
                             <TextView
                                 android:layout_width="wrap_content"
@@ -436,23 +438,23 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="12dp"
             android:orientation="horizontal">
-
             <Button
-                android:layout_width="0dp"
-                android:layout_height="80dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:backgroundTint="#7A3219"
+                android:text="Share"
+                android:layout_weight="1"
+                android:textColor="#FFFFFF" />
+            <Button
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
                 android:layout_marginEnd="8dp"
                 android:layout_weight="1"
                 android:backgroundTint="#7A3219"
                 android:text="Favorite"
                 android:textColor="#FFFFFF" />
 
-            <Button
-                android:layout_width="70dp"
-                android:layout_height="32dp"
-                android:backgroundTint="#7A3219"
-                android:text="Share"
-                android:textColor="#FFFFFF"
-                android:textSize="9sp" />
+
         </LinearLayout>
     </LinearLayout>
 </LinearLayout>
