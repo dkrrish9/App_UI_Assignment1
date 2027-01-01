@@ -1,3 +1,24 @@
 <resources>
     <string name="app_name">My App</string>
+    <string name="genre_action">Action</string>
+    <string name="genre_fantasy">Fantasy</string>
+    <string name="genre_romance">Romance</string>
+    <string name="genre_mystery">Mystery</string>
+    <string name="welcome">Welcome Back!</string>
+    <string name="discover_books">Discover your next favourite book</string>
+    <string name="search">Search books...</string>
+    <string name="search_icon">Search icon</string>
+    <string name="explore">Explore Genres</string>
+    <string name="like">You May Like</string>
+    <string name="popular_books">Popular Books</string>
+    <string name="recently_added">Recently Added</string>
+    <string name="book_atomic_habits">Atomic Habits Book Cover</string>
+    <string name="book_ikigai">Ikigai Book Cover</string>
+    <string name="book_psychology_of_money">Psychology Of Money Book Cover</string>
+    <string name="book_silent_patient">Silent Patient Book Cover</string>
+    <string name="book_good_girl">Good Girl Guide to Murder Book Cover</string>
+    <string name="book_inheritance_game">The Inheritance Games Book Cover</string>
+    <string name="book_thousand_splendid_suns">Thousand Splendid Suns Book Cover</string>
+    <string name="book_kite_runner">Kite Runner Book Cover</string>
+    <string name="book_palace_of_illusions">Palace Of Illusions Book Cover</string>
 </resources>
