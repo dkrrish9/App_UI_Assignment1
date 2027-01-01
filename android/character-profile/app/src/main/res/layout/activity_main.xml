@@ -16,7 +16,7 @@
         android:orientation="vertical">
 
         <TextView
-            android:layout_width="80dp"
+            android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_gravity="center"
             android:layout_marginBottom="12dp"
@@ -27,7 +27,8 @@
 
         <ScrollView
             android:layout_width="match_parent"
-            android:layout_height="wrap_content">
+            android:layout_height="0dp"
+            android:layout_weight="1">
 
             <LinearLayout
                 android:layout_width="match_parent"
@@ -84,7 +85,6 @@
                     android:layout_height="wrap_content"
                     android:layout_marginTop="8dp"
                     android:layout_marginBottom="8dp"
-                    android:gravity="end"
                     android:text="Equipment"
                     android:textColor="#1A1A1A"
                     android:textSize="16sp"
@@ -102,6 +102,8 @@
                         <LinearLayout
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
+                            android:padding="12dp"
+                            app:cardElevation="4dp"
                             android:gravity="center_vertical"
                             android:orientation="horizontal">
                             <ImageView
@@ -235,6 +237,49 @@
                             android:text="+ Level Up"
                             android:textColor="#FFFFFF"
                             android:textSize="12sp" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal"
+                            android:padding="10dp">
+
+                            <ImageView
+                                android:layout_width="10dp"
+                                android:layout_height="10dp"
+                                android:src="@android:drawable/ic_menu_manage" />
+
+                            <LinearLayout
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="10dp"
+                                android:layout_weight="1"
+                                android:orientation="horizontal">
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Wind Shield"
+                                    android:textColor="#1A1A1A"
+                                    android:textSize="15sp" />
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Blocks 80 damage"
+                                    android:textColor="#666666"
+                                    android:textSize="13sp" />
+                            </LinearLayout>
+
+                            <Button
+                                android:layout_width="55dp"
+                                android:layout_height="80dp"
+                                android:backgroundTint="#7A3219"
+                                android:text="+ Level Up"
+                                android:textColor="#FFFFFF"
+                                android:textSize="12sp" />
+                        </LinearLayout>
                     </LinearLayout>
                 </androidx.cardview.widget.CardView>
 
@@ -243,43 +288,7 @@
                     android:layout_height="wrap_content"
                     android:layout_marginBottom="8dp"
                     app:cardCornerRadius="10dp">
-                    <LinearLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:gravity="center_vertical"
-                        android:orientation="horizontal"
-                        android:padding="10dp">
-                        <ImageView
-                            android:layout_width="10dp"
-                            android:layout_height="10dp"
-                            android:src="@android:drawable/ic_menu_manage" />
-                        <LinearLayout
-                            android:layout_width="0dp"
-                            android:layout_height="wrap_content"
-                            android:layout_marginStart="10dp"
-                            android:layout_weight="1"
-                            android:orientation="horizontal">
-                            <TextView
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:text="Wind Shield"
-                                android:textColor="#1A1A1A"
-                                android:textSize="15sp" />
-                            <TextView
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:text="Blocks 80 damage"
-                                android:textColor="#666666"
-                                android:textSize="13sp" />
-                        </LinearLayout>
-                        <Button
-                            android:layout_width="55dp"
-                            android:layout_height="80dp"
-                            android:backgroundTint="#7A3219"
-                            android:text="+ Level Up"
-                            android:textColor="#FFFFFF"
-                            android:textSize="12sp" />
-                    </LinearLayout>
+
                 </androidx.cardview.widget.CardView>
 
                 <androidx.cardview.widget.CardView
@@ -340,13 +349,14 @@
                             android:layout_height="32dp"
                             android:src="@android:drawable/ic_menu_send" />
                         <LinearLayout
-                            android:layout_width="0dp"
+                            android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
                             android:orientation="vertical">
+
                             <TextView
                                 android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
+                                android:layout_height="11dp"
                                 android:text="Tempest Leap"
                                 android:textColor="#1A1A1A"
                                 android:textSize="15sp" />
@@ -358,7 +368,7 @@
                                 android:textSize="13sp" />
                         </LinearLayout>
                         <Button
-                            android:layout_width="wrap_content"
+                            android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:backgroundTint="#7A3219"
                             android:text="+ Level Up"
@@ -383,8 +393,9 @@
                 android:text="Favorite"
                 android:textColor="#FFFFFF" />
             <Button
-                android:layout_width="70dp"
-                android:layout_height="32dp"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
                 android:backgroundTint="#7A3219"
                 android:text="Share"
                 android:textColor="#FFFFFF"
