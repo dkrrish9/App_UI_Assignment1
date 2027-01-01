@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Main Text -->
+    <color name="nexora_background">#14110F</color>
+    <color name="nexora_surface">#424205</color>
+    <color name="nexora_text">#F5EFEA</color>
+    <color name="nexora_muted">#A6988E</color>
+
+    <!-- Brand -->
+    <color name="nexora_coffee">#03786D</color>
+    <color name="nexora_coffee_light">#C69C82</color>
+    <color name="nexora_cocoa">#D8C8BC</color>
+    <color name="nexora_ochre">#E5B36E</color>
+    <color name="nexora_sage">#8BA888</color>
+    <color name="nexora_clay">#D48C70</color>
+
+    <!-- Quick Action -->
+    <color name="nexora_icon_cream">#39273C</color>
+    <color name="nexora_icon_ochre">#3A4854</color>
+    <color name="nexora_icon_sage">#5C753F</color>
+    <color name="nexora_icon_clay">#42271E</color>
+    <color name="nexora_icon_taupe">#282422</color>
+</resources>
